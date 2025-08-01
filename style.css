@@ -1,0 +1,210 @@
+html{
+    font-family: "Montserrat", sans-serif;
+    font-size: 16px;
+   
+    
+}
+h1{
+    font-family: Montserrat;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 2rem;
+    line-height: 100%;
+    letter-spacing: 0%;
+}
+h2{
+    font-family: Montserrat;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 1.3rem;
+    line-height: 100%;
+    letter-spacing: 0%;
+}
+h3{
+    font-family: Montserrat;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 1.3rem;
+    line-height: 100%;
+    letter-spacing: 0%;
+
+}
+nav{
+    padding: 1rem 0 1rem 6rem;
+    background-color: #02A28F;
+    color: #fff;
+    font-family: Montserrat;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 2.25rem;
+    line-height: 100%;
+    letter-spacing: 0%;
+
+}
+#pagina{
+    display: grid;
+    grid-template-columns:  60% auto;
+    grid-column-gap: 1.3rem;
+    padding-left: 0 3rem 0 4rem;
+}
+#menuPrincipal{
+    padding: 5rem 0 0 6rem;
+    border-radius: .5rem;
+}
+#banerArticle{
+    width: 744;
+    height: 396;
+    opacity: 1;
+    top: 7.5rem;
+    left: 10rem;
+    gap: .9rem;
+    border-radius: .9rem;
+    padding: 20rem 0 .5rem 1.5rem;
+    color: #fff;
+    background-image: url(IMAGENS/banerArticle.jpg);
+    background-size: cover;
+}
+#banerArticle>p{
+    font-family: Montserrat;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 0%;
+}
+span{
+    font-weight: 700;
+}
+#frame1{
+    margin-top: 2rem;
+}
+#headerFrame1{
+    display: grid;
+    grid-auto-flow: column;
+    color: #fff;
+    background-color: #02A28F;
+    width: 744;
+    height: 56;
+    justify-content: space-between;
+    opacity: 1;
+    padding-top: 1rem;
+    padding-right: 1.5rem;
+    padding-bottom: 1rem;
+    padding-left: 1.5rem;
+    border-radius: .5rem;
+}
+#cards{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+}
+.card{
+    width: 100%;
+    padding: 1rem;
+}
+.card>img{
+    width: 90%;
+}
+#titleSideBar, #titleCategorias{
+    background-color: #02A28F;
+    color: #fff;
+    opacity: 1;
+    padding-top: .02rem;
+    padding-right: 1.5rem;
+    padding-bottom: .02rem;
+    padding-left: 1.5rem;
+    gap: .6rem;
+    border-radius: .6rem;
+    margin-bottom: 2rem;
+}
+#sideBar, #categorias{
+    padding: 5rem 6rem 0 0 ;
+    border-radius: .5rem;
+}
+.sideCard{
+    display: grid;
+    grid-auto-flow: column;
+    justify-content: left;
+    background-color: #fff;
+    gap: 1.5rem;
+    border-radius: .5rem;
+    box-shadow: 0 .9rem .9rem 0 #0000001A;
+    margin-bottom: 1rem;
+}
+.sideCard> div>p{
+    font-family: Montserrat;
+    font-weight: 500;
+    font-style: Medium;
+    font-size: .6rem;
+    line-height: 100%;
+    letter-spacing: 0%;
+    
+}
+.sideCard>div>h4{
+    font-family: Montserrat;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: .9rem;
+    line-height: 100%;
+    letter-spacing: 0%;    
+    margin-bottom: 0;
+}
+#categoriaList>ul>li{
+    padding: 1rem;
+    justify-content: left;
+}
+#categoriaList>ul{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    align-items: center;
+    list-style-type:none;
+}
+#categoriaList>ul>div{
+    text-align: right;
+}
+footer{
+    font-family: Montserrat;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: .9rem;
+    background-color: #02A28F;
+    text-align: center;
+    color: #fff;
+    opacity: 1;
+    padding-top: 1rem;
+    padding-bottom: 1rem; 
+}
+
+/*Tela mobile*/
+
+@media only screen and (max-width:767px){
+    nav{
+        padding: 1rem 0 1rem 0;
+        font-size: 1.5rem;
+        text-align: center;
+    }
+    #pagina{
+        display: flex;
+        flex-direction: column;
+    } 
+    #menuPrincipal{
+        padding: 5rem 0 0 0;
+        border-radius: .5rem;
+    }
+    #sideBar, #categorias{
+        padding: 5rem 0 0 0 ;
+        border-radius: .5rem;
+    }
+    footer{
+        font-family: Montserrat;
+        font-weight: 600;
+        font-style: SemiBold;
+        font-size: .9rem;
+        background-color: #02A28F;
+        text-align: center;
+        color: #fff;
+        opacity: 1;
+        padding-top: 1rem;
+        padding-bottom: 1rem;
+    }
+}
